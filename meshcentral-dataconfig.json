@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "mongodb": "${MONGODB_URI}",
+    "port": 8080,
+    "redirPort": 0,
+    "wanonly": true,
+    "exactports": true,
+    "tlsoffload": "127.0.0.1",
+    "allowLoginToken": true
+  },
+  "domains": {
+    "": { "title": "MeshCentral on Railway", "minify": true }
+  }
+}
